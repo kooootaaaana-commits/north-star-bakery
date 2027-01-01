@@ -1,181 +1,105 @@
-/* Global styles */
+/* Favorite product buttons */
 
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #FFF8F0;
-    color: #2F2A26;
-    line-height: 1.6;
-}
-
-h1, h2, h3 {
-    font-family: Georgia, serif;
-    color: #6B3E26;
-}
-/* Header design */
-
-/* Use warm brown to reflect the bakery's handmade style */
-header {
-    background-color: #6B3E26;
-    color: #FFF8F0;
-    padding: 24px 16px;
-    text-align: center;
-}
-
-/* Make the bakery name stand out from other text */
-header h1 {
-    color: #FFF8F0;
-    font-size: 2rem;
-    margin: 0 0 16px;
-}
-header {/* Using brown color, express the warmth of a bakery*/
-    background-color: #6B3E26; /*maintain the contrast of words and setting*/
-    color: #FFF8F0;/* Add white space to eliminate the cramped feeling. */
-    padding: 24px 16px;
-    text-align: center;
-}
-
-header h1 {/* Display the store name prominently to make it stand out.*/
-    color: #FFF8F0;/*Add space between the store name and the navigation.*/
-    font-size: 2rem;
-    margin: 0 0 16px;
-}
-
-nav ul {
-    list-style: none;/* delete the black point of the list */
-    margin: 0;
-    padding: 0;
-    display: flex;/*Using Flexbox*/
-    flex-direction: column;/*Arrange elements vertically*/
-    align-items: center;/*Center the element*/
-    gap: 12px;/*Set the spacing between each item.*/
-}
-
-nav a {
-    color: #FFF8F0;
-    text-decoration: none;/*Remove the underline from links*/
-    font-weight: bold;/*Make the text bold*/
-    display: block;
-    padding: 8px 16px;/*Expand the clickable/tappable area of ​​a link*/
-}
-
-nav a:hover,/*Apply when the mouse is placed over the link*/
-nav a:focus-visible {
-    background-color: #D88C5A;/*Applied primarily when a link is selected using the keyboard*/
-    color: #2F2A26;/*Change the background color of the selected link*/
-    border-radius: 6px;/*change the color for words*/
-    /*Round the corners*/
-}
-main {
-    max-width: 1100px;/*Prevent the main text from spreading too wide horizontally*/
-    margin: 0 auto;/*Center the main content*/
-    padding: 24px 16px;/*Set an inner margin of 24px for the top and bottom, and 16px for the left and right.*/
-}
-
-section {
-    margin-bottom: 32px;/*Increase the spacing between sections*/
-}
-
-h2 {
-    font-size: 1.75rem;
-    margin-bottom: 16px;
-}
-
-h3 {
-    font-size: 1.25rem;
+.product-list li {
     margin-bottom: 12px;
 }
-img, video {
-    max-width: 100%;/*Ensure that images and videos do not exceed the width of their parent element.*/
-    height: auto;/*Maintain the original aspect ratio*/
-    border-radius: 8px;/*Round the corners of images or videos*/
+
+.favorite-button {
+    margin-left: 12px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
 }
 
-audio {
-    width: 100%;/*Adjust the width of the audio player to fit the screen*/
-    max-width: 500px;/*Prevent the audio player from expanding more than necessary*/
-}
+/* Favorites section */
 
-form {
-    max-width: 650px;/*Prevent the form from becoming too wide*/
-    margin: 0 auto;
-    padding: 24px;
-    border: 2px solid #6B3E26;/*Add borders to forms or input fields*/
-    border-radius: 8px;
-}
-
-label {
-    font-weight: bold;/*Make the names of input fields stand ou*/
-}
-
-input:not([type="radio"]):not([type="checkbox"]):not([type="submit"]),
-select,
-textarea {
-    width: 100%;/*Match the width of the input field to its parent element.*/
-    padding: 12px;/*Add padding inside the input field.*/
-    margin: 8px 0 16px;
-    border: 1px solid #6B3E26;
-    border-radius: 4px;
-    font: inherit;/*Use the same font as the page*/
-    background-color: #FFF8F0;
-    color: #2F2A26;
-}
-
-button,
-input[type="submit"] {
-    background-color: #D88C5A;
-    color: #2F2A26;
-    padding: 12px 24px;
+#favorites {
+    background-color: #FFFFFF;
     border: 2px solid #6B3E26;
-    border-radius: 6px;
-    font: inherit;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+#favorite-count {
     font-weight: bold;
-    cursor: pointer;/*Change the mouse cursor to a finger shape*/
+    color: #6B3E26;
 }
 
-button:hover,/*Change the design when the mouse is placed over the button.*/
-input[type="submit"]:hover {
-    background-color: #6B3E26;
-    color:#FFF8F0;
+#favorites a {
+    color: #6B3E26;
+    font-weight: bold;
 }
 
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-button:focus-visible {
-    outline: 3px solid #6B3E26;
-    outline-offset: 3px;
-}
-footer {/*Use the same background color and text color as the header.*/
-    background-color: #6B3E26;
-    color: #FFF8F0;
-    text-align: center;
-    padding: 20px 16px;
+/* Contact form layout */
+
+#contact-form fieldset {
+    min-width: 0;
+    margin-bottom: 20px;
+    padding: 16px;
+    border: 1px solid #6B3E26;
+    border-radius: 6px;
 }
 
-footer p {
-    margin: 0;
+#contact-form legend {
+    font-weight: bold;
+    color: #6B3E26;
 }
 
-footer a {
-    color: #FFF8F0;
+#contact-form label:not([for="order"]):not([for="question"]) {
+    display: block;
 }
-@media (min-width: 768px) {/*Applied when the screen width is 768px or greater*/
-    nav ul {
-        flex-direction: row;/*Arrange the navigation items side by side*/
-        justify-content: center;
-        gap: 24px;
+
+#contact-form input:not([type="radio"]),
+#contact-form textarea {
+    margin: 6px 0 8px;
+}
+
+/* Validation error messages */
+
+.field-error {
+    color: #A12B24;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 4px 0 12px;
+}
+
+.field-error:empty {
+    display: none;
+}
+
+#contact-form input[aria-invalid="true"] {
+    border: 2px solid #A12B24;
+}
+
+#contact-form input[type="radio"][aria-invalid="true"] {
+    outline: 2px solid #A12B24;
+}
+
+/* Successful validation and storage feedback */
+
+.success-message,
+#favorites-note {
+    color: #28633A;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+#favorites-note:empty {
+    display: none;
+}
+
+/* Responsive design for mobile devices */
+
+@media (max-width: 767px) {
+    .favorite-button {
+        display: block;
+        margin: 6px 0 12px;
     }
 
-    header h1 {
-        font-size: 2.5rem;/*Display the store name more prominently*/
+    #favorites {
+        padding: 16px;
     }
 
-    main {
-        padding: 40px 32px;
+    #contact-form {
+        padding: 12px;
     }
 }
