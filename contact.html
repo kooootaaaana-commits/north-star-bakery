@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>North Star Bakery - Contact</title>
 </head>
+
 <body>
 
 <header>
@@ -20,6 +22,7 @@
         </ul>
     </nav>
 </header>
+
 <main>
     <section>
         <h2>Contact North Star Bakery</h2>
@@ -29,22 +32,26 @@
     <section>
         <h2>Contact Form</h2>
 
-        <form>
+        <form id="contact-form" novalidate>
+
             <fieldset>
                 <legend>Customer Information</legend>
 
                 <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-
-                <br><br>
+                <input type="text" id="name" name="name"
+                       aria-describedby="name-error" required>
+                <p id="name-error" class="field-error"></p>
 
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-
-                <br><br>
+                <input type="email" id="email" name="email"
+                       aria-describedby="email-error" required>
+                <p id="email-error" class="field-error"></p>
 
                 <label for="date">Preferred Pickup Date:</label>
-                <input type="date" id="date" name="date" required>
+                <input type="date" id="date" name="date"
+                       aria-describedby="date-error" required>
+                <p id="date-error" class="field-error"></p>
+
             </fieldset>
 
             <fieldset>
@@ -52,37 +59,52 @@
 
                 <p>Inquiry Type:</p>
 
-                <input type="radio" id="order" name="inquiry" value="order" required>
+                <input type="radio" id="order" name="inquiry"
+                       value="order" aria-describedby="inquiry-error" required>
                 <label for="order">Order</label>
 
-                <input type="radio" id="question" name="inquiry" value="question">
+                <input type="radio" id="question" name="inquiry"
+                       value="question" aria-describedby="inquiry-error">
                 <label for="question">Question</label>
 
-                <br><br>
+                <p id="inquiry-error" class="field-error"></p>
 
                 <label for="details">Product Details:</label>
-                <textarea id="details" name="details" rows="4" cols="40"></textarea>
+                <textarea id="details" name="details"
+                          rows="4" cols="40"
+                          aria-describedby="favorites-note"></textarea>
 
-                <br><br>
+                <p id="favorites-note"></p>
 
                 <label for="allergies">Allergy Information:</label>
-                <textarea id="allergies" name="allergies" rows="3" cols="40"></textarea>
+                <textarea id="allergies" name="allergies"
+                          rows="3" cols="40"></textarea>
+
             </fieldset>
 
             <button type="submit">Submit</button>
+
+            <p id="form-status" role="status"></p>
+
         </form>
     </section>
+
     <section>
-    <h2>Visit Us</h2>
+        <h2>Visit Us</h2>
 
-    <h3>Opening Hours</h3>
-    <p>Monday - Saturday: 7:00 AM - 5:00 PM</p>
-    <p>Sunday: Closed</p>
+        <h3>Opening Hours</h3>
+        <p>Monday - Saturday: 7:00 AM - 5:00 PM</p>
+        <p>Sunday: Closed</p>
 
-    <h3>Location</h3>
-    <p>Contact us for our bakery address and directions.</p>
-</section>
+        <h3>Location</h3>
+        <p>Contact us for our bakery address and directions.</p>
+    </section>
+
 </main>
+
 <footer>
     <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
 </footer>
+
+</body>
+</html>
