@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>North Star Bakery - Products</title>
 </head>
 <body>
 
-</body>
-</html>
 <header>
     <h1>North Star Bakery</h1>
 
@@ -22,6 +21,7 @@
         </ul>
     </nav>
 </header>
+
 <main>
     <section>
         <h2>Our Products</h2>
@@ -31,7 +31,7 @@
     <section>
         <h2>Breads</h2>
         <p>We offer freshly baked bread every day.</p>
-        <ul>
+        <ul class="product-list">
             <li>Signature Loaf</li>
             <li>Whole Wheat Bread</li>
             <li>Sourdough Bread</li>
@@ -42,7 +42,7 @@
     <section>
         <h2>Pastries</h2>
         <p>Enjoy our selection of sweet pastries.</p>
-        <ul>
+        <ul class="product-list">
             <li>Croissants</li>
             <li>Cookies</li>
             <li>Cinnamon Rolls</li>
@@ -53,13 +53,25 @@
     <section>
         <h2>Cakes</h2>
         <p>Our cakes are perfect for special occasions.</p>
-        <ul>
+        <ul class="product-list">
             <li>Chocolate Cake</li>
             <li>Vanilla Cake</li>
         </ul>
         <p>Price Range: $15 - $30</p>
     </section>
+
+    <section id="favorites">
+        <h2>My Favorites</h2>
+        <p id="favorite-count" aria-live="polite">0 items saved</p>
+        <ul id="favorites-list"></ul>
+        <a href="contact.html">Contact us about your favorites</a>
+    </section>
+
 </main>
+
 <footer>
     <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
 </footer>
+
+</body>
+</html>
